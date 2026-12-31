@@ -1,7 +1,9 @@
 # Personal Projects
 
 Author: Allison H. Cheon
+
 Created: 12.31.2026
+
 Last Revised: 12.31.2026
 
 # Purpose
