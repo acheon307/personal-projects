@@ -19,7 +19,6 @@
 
 - [ ] Satellite formation flying
 - [ ] Earth-Moon Lagrange point station keeping
-- [ ] CubeSat attitude determination and control
 - [ ] VTOL transition control
 
 ## Embedded Systems
@@ -29,3 +28,5 @@
 - [ ] Magnetic induction communication
 - [ ] Underwater optical communication
 
+## Machine Learning 
+- [ ] Dust Storm Prediction with CNN
