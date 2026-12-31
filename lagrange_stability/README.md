@@ -1,0 +1,26 @@
+# Effects of Lunar Mass and Orbit Eccentricity on Earth-Moon L1 Lagrange Point Location and Stability 
+
+## Project Background and Overview
+The Earth-Moon system contains five Lagrange points, where gravitational forces and the effects of orbital rotation balance in a rotating reference frame. The L1 point lies between Earth and the Moon and is important for spacecraft navigation and lunar exploration. However, its location and stabiliyt depend on the masses of Earth and the Moon and their orbital motion. This porject investigates how changes in the Moon's orbital eccentricity and the Earth-Moon mass ratio influence the location and stability of L1.
+
+According to NASA, the Moon has an average orbital eccentricity of approximately 0.0549 and a mean distance of 384,400 kilometers from Earth because its orbit is elliptical. This distance changes throughout the month. Hysa (2024) investigates the linear and nonlinear dynamics near the Earth-Moon L1 and L2 points, providing a foundation for studying their equilibrium locations and stability. Additionally, Alvarado and Singh (2024) examine the Elliptic Restricted Three-Body Problem (ER3BP), which demonstrates how elliptical motion affects trajectories near Lagrange points. These studies provide the mathematical background for this project’s MATLAB simulations. 
+
+The project begins with the Circular Restricted Three-Body Problem (CR3BP), which assumes Earth and the Moon move in circular orbits and a third object has negligible mass. The mass ratio is defined as:  = mM /mE +mM where (mE ) and (mM ) represent the masses of Earth and the Moon. For the actual Earth-Moon system,  is approximately 0.01215. Following the normalized CR3BP formulation used to calculate L1, the equilibrium equation is: Ux = x - (1-  )(x+ ) / |x+u|^3 -  (x+-1 ) / |x+ -1|^3 = 0. Here, (x) represents the position of L1 along the Earth-Moon axis. In the first MATLAB script, fzero() is used to solve this equation for different mass ratios, and the calculated positions are compared with Hysa’s results. 
+
+To examine stability, the equations of motion are written as a first-order system using the state vector: X = [x y z vx vy vz]. The equations of motion are x=2y+Ux , y=-2x-Uy z=Uz. The jacobian matrix is then evaluated at L1: J = [0 0 0 Uxx -Uyx Uzx, 0 0 0 Uxy -Uyy Uzy, 0 0 0 Uxz -Uyz Uzz, 1 0 0 0 -2 0, 0 1 0 2 0 0, 0 0 1 0 0 0]. The eigenvalues of this matrix determine the local stability of L1. MATLAB’s eig() function will be used to identify unstable, stable and oscillatory modes. 
+
+## MATLAB Scripts
+The mathematical analysis is organized into four MATLAB scripts. 
+
+The first script calculates the L1 location for different mass ratios using fzero(). Increasing the Moon’s mass relative to Earth’s is expected to shift L1 toward Earth, while decreasing the mass ratio moves L1 closer to the Moon. These calculations provide the foundation for comparing different gravitational conditions. 
+
+The second script focuses on stability through the Jacobian matrix and its eigenvalues. Positive real eigenvalues indicate growing perturbations, negative real eigenvalues indicate decaying perturbations and purely imaginary eigenvalues represent oscillatory modes in the linearized system. The CR3BP predicts that L1 is unstable because disturbances can grow over time. 
+
+The third script will extend the circular model to the ER3BP by introducing a rotating-pulsating reference frame. The changing Earth-Moon separation is modeled by: r(v) = a(1 - e^2)/ 1 + ecosv, where (a) is the semimajor axis, (e) is orbital eccentricity and (v) is true anomaly. Using this equation, the physical position of the L1 equilibrium-point analog will be calculated throughout one lunar orbit and compared with the circular model. The maximum and minimum distances will also be examined for different eccentricities and mass ratios. 
+
+The fourth script will investigate small perturbations near L1 using the ER3BP equations of motion. MATLAB’s ode45() solver will numerically integrate the perturbed trajectories. The Jacobian and Floquet multipliers will then be used to evaluate how disturbances evolve over one orbital period. Floquet theory provides a mathematical method for determining the stability of periodic differential equations. (Wu et al., 2022). 
+
+## Project Results and Conclusions
+This project examines how orbital eccentricity and mass ratio affect the Earth-Moon L1 point through numerical calculations and stability analysis. The mass ratio determines the normalized location of L1, while orbital eccentricity causes the physical position of its elliptical-model analog to change throughout the Moon’s orbit. Greater eccentricity is expected to produce larger variations between its minimum and maximum distances. 
+
+The MATLAB simulations will help compare these effects and determine how small disturbances behave near L1. Although the circular model predicts that L1 is unstable, the elliptical model introduces periodic changes that require additional stability analysis. Understanding these relationships is important for spacecraft trajectory design and maintaining spacecraft near Lagrange points. Overall, our project demonstrates how differential equations, numerical methods and nonlinear dynamics can be applied to the Earth-Moon system. 
