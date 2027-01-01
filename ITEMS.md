@@ -18,7 +18,7 @@
 ## Aerospace and Space Systems
 
 - [ ] Satellite formation flying
-- [ ] Earth-Moon Lagrange point station keeping
+- [X] Earth-Moon Lagrange point station keeping
 - [ ] VTOL transition control
 
 ## Embedded Systems
