@@ -35,7 +35,7 @@ For our baseline model, we chose the Adative Moment (Adam) optimizer which combi
 
 BCE Loss Function:
 
-![BCE](bce.png "Equation for BCE Loss Function")
+![BCE](images/bce.png "Equation for BCE Loss Function")
 
 N is the number of observations. $y_i$ is the actual binary label of the $i^th$ observation, and $p_i$ is the predicted probabilty of the $i^th$ obsercation in class 1.
 
@@ -55,32 +55,32 @@ Let:
 
 For Accuracy: 
 
-![accuracy](accuracy.png "Equation for accuracy")
+![accuracy](images/accuracy.png "Equation for accuracy")
 
 Accuracy measure the overall proportion of correct predictions. It is calculated by taking the ratio of the correctly predicted instances to the total number of instances.
 
 For Precision:
 
-![precision](precision.png "Equation for precision")
+![precision](images/precision.png "Equation for precision")
 
 Precision measures how many of the predicted positive instances are actually correct. It focuses on calculating the model’s ability to avoid false positives.
 
 For Recall:
 
-![recall](recall.png "Equation for recall")
+![recall](images/recall.png "Equation for recall")
 
 
 Recall or Sensitivity is how many actual positive instances the model identifies correctly.
 
 For F1 Score:
 
-![f1score](f1score.png "Equation for F1 Score")
+![f1score](images/f1score.png "Equation for F1 Score")
 
 The F1 score is the mean of precision and recall to balance false positives and false negatives. This is helpful for imbalance data sets or for when both precision and recall are significant. 
 
 For Specificity:
 
-![specificity](specificity.png "Equation for specificity")
+![specificity](images/specificity.png "Equation for specificity")
 
 Specificity measures the proportion of actual negative instances correctly identified by the model. It is the opposite of recall.
 
