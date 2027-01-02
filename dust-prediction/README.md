@@ -15,7 +15,9 @@ We focused on automating dust storm detection through Convolutional Neural Netwo
 
 ## Theory 
 ### Data Preprocessing
-The raw dataset consisted of RGB satellite images and their corresponding annotated masks indicating dust storm regions. The images were of varying dimensions which is fixed later. We separated the files into two lists: one for the original images and one for the annotations. The dataset was then split into training and testing sets using 70% of the data for training and the remaining 30% for testing. 
+The raw dataset consisted of RGB satellite images and their corresponding annotated masks indicating dust storm regions. These images were obtained from a project called "ELAI_Dust_Storm - Preprocessing" by Nuwan_Sri_Bandara on Kaggle. https://www.kaggle.com/code/nuwansribandara/elai-dust-storm-preprocessing 
+
+The images were of varying dimensions which is fixed later. We separated the files into two lists: one for the original images and one for the annotations. The dataset was then split into training and testing sets using 70% of the data for training and the remaining 30% for testing. 
 
 After separating the images, they were all then resized to a reasonable resolution for GPU memory constraints. Then, they were converted into PyTorch tensors and normalized to the range [0,1] to make scaling and evaluation consistent. To work with PyTorch, all the images needed to have matching dimensions. Thus, the images were resized to squares of side lengths of 512 pixels before being fed to the model.
 
