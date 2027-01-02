@@ -29,4 +29,4 @@
 - [ ] Underwater optical communication
 
 ## Machine Learning 
-- [ ] Dust Storm Prediction with CNN
+- [X] Dust Storm Prediction with CNN
